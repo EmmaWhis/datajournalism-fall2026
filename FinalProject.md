@@ -21,12 +21,12 @@ This story will also look into and give a perspective on the declining literacy 
 Literacy Rate vs Education Spending Scatter Plot - Jai
 * https://datawrapper.dwcdn.net/G1C88/2/
   
-** Combined dataset used: https://drive.google.com/file/d/1vCpc6pK0OTz4judpu-G06MUkJI24R6Ga/view?usp=drive_link 
+  * Combined dataset used: https://drive.google.com/file/d/1vCpc6pK0OTz4judpu-G06MUkJI24R6Ga/view?usp=drive_link 
 
 Literacy Rates vs Education Spending in the US - Navin
 * https://www.datawrapper.de/_/X5x0K/
   
-** Dataset used: https://american0-my.sharepoint.com/:x:/g/personal/ng3757a_american_edu/IQCOKp4inUe9T6ZeL4CcmSoHAWQDxIyz1b06arKrADTB2R0?e=Th82WZ 
+  * Dataset used: https://american0-my.sharepoint.com/:x:/g/personal/ng3757a_american_edu/IQCOKp4inUe9T6ZeL4CcmSoHAWQDxIyz1b06arKrADTB2R0?e=Th82WZ 
 
 ### Nut Graf
 While the global literacy rates have increased from 81.12% in 2000 to 87.74% in 2024, reading achievement for American children has declined from its peak in 2012. An analysis of more that five decades of National Assessment of Educational Progress data shows that the average reading among American children dropped seven points between 2012 and 2025. This leaves students just one point higher than they were in 1971. Meanwhile, the World Bank and UNESCO data shows major differences in global literacy growth, with the expenditure data showing that putting a greater portion of government spending towards education does not necessarily mean higher literacy achievement. In 2022, Ethiopia allocated 23.01% of its government expenditure to education and reported an adult literacy rate of 60.46%. Conversely,  Bangladesh allocated just 12.40% and reported a literacy rate of 79%. Although these datasets measure different aspects of literacy and spending, the different outcomes raise questions about how educational investment and other factors outside of funding influence literacy rates in both the United States and around the world. 
