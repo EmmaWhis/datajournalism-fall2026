@@ -41,15 +41,15 @@ Internationally, we would select countries to use as potential case studies. We 
 ## Data Sources
 **World Bank/ UNESCO Institute for Statistics: Literacy Rates (% of people age 15+)** 
 * Original (RAW CSV): https://data.worldbank.org/indicator/SE.ADT.LITR.ZS
-* Excel (Edited/Cleaned): https://american0-my.sharepoint.com/:x:/g/personal/ng3757a_american_edu/IQD0H0AnNzebTbBF3elhEWALAdI2YDFCRAThtwdVH7FKRDc?e=9Ma3ex
+  * Excel (Edited/Cleaned): https://american0-my.sharepoint.com/:x:/g/personal/ng3757a_american_edu/IQD0H0AnNzebTbBF3elhEWALAdI2YDFCRAThtwdVH7FKRDc?e=9Ma3ex
 
 **The Nation's Report Card/ The National Assessment of Educational Progress**
 * Original Excel: https://docs.google.com/spreadsheets/d/1TYP8X18WtLkMMUOKJ53vYqlEo7T5u0Ro/edit?usp=drive_link&ouid=108837847747760635444&rtpof=true&sd=true 
-* Excel (Edited/Cleaned): https://american0-my.sharepoint.com/:x:/g/personal/ew8285a_american_edu/IQA7-OTw7v6mRqNvfqMWvPEvAferoKBKIIyz6DvconZn2-I?e=MEWqkf
+  * Excel (Edited/Cleaned): https://american0-my.sharepoint.com/:x:/g/personal/ew8285a_american_edu/IQA7-OTw7v6mRqNvfqMWvPEvAferoKBKIIyz6DvconZn2-I?e=MEWqkf
 
 **World Bank/ UNESCO Institute for Statistics: Government Expenditure on Education (% of government expenditure)**
 * Original (RAW CSV): https://datahub.io/world-development-indicators/se.xpd.totl.gb.zs
-* Excel (Edited/Cleaned): https://american0-my.sharepoint.com/:x:/g/personal/ng3757a_american_edu/IQDRxj8icwT9TKSweroU_XT0Af1pCYOTXwkixtByzZl39XA?e=uzs1jc
+  * Excel (Edited/Cleaned): https://american0-my.sharepoint.com/:x:/g/personal/ng3757a_american_edu/IQDRxj8icwT9TKSweroU_XT0Af1pCYOTXwkixtByzZl39XA?e=uzs1jc
 
 **Data from the World Bank/ UNESCO Institute for Statistics Literacy and Expenditure Combined**
 * https://drive.google.com/file/d/1vCpc6pK0OTz4judpu-G06MUkJI24R6Ga/view?usp=drive_link 
@@ -63,18 +63,23 @@ Internationally, we would select countries to use as potential case studies. We 
 * Found reading scores that showed periods of improvement or decline.
 * Compared recent reading scores with past high scoring periods to help understand the extent of the declining literacy achievement.
 
-**World Bank and UNESCO**
+**World Bank and UNESCO Literacy and Expenditure**
 * Downloaded the World Bank/UNESCO Institute for Statistics datasets on the following:
-** Literacy Rates [% of people age 15+]
-** Government Expenditure on Education [% of government expenditure]
+  * Literacy Rates [% of people age 15+]
+  * Government Expenditure on Education [% of government expenditure]
 * Cleaned both datasets to isolate country data and show trends over time
 * Analyzed Literacy Rates dataset & took relevant country data showing that more spending on education was not equivalent to higher literacy rates
 * Analyzed Government Expenditure on Education for the same reason
 * After collating global data (from countries outside the US), used the Government Expenditure on Education data to inform US-specific analysis
-** US data was from 2015 to 2021
-** 2015 data shows 13.55% of spending was towards education
-** 2021 showed a low of 11.31% of spending
-** 2017 showed the largest amount of spending (13.88%)
+  * US data was from 2015 to 2021
+  * 2015 data shows 13.55% of spending was towards education
+  * 2021 showed a low of 11.31% of spending
+  * 2017 showed the largest amount of spending (13.88%)
+ 
+**Data from the World Bank/ UNESCO Institute for Statistics Literacy and Expenditure Combined**
+* The World Bank and UNESCO Literacy and Expenditure datasets were put into ChatGPT. Chat was then asked to help combine the two
+* Reviewed to check for accuracy
+* After confirming accuracy, this set was used to create one Datawrapper visualization 
 
 ### Findings From the Data 
 Initial analysis of the NAEP Long Term data suggests that the recent declines in American reading achievement are part of a larger trend rather than something that has come about in the wake of COVID-19. Although comparisons between some recent assessment years do not show statistically significant changes, comparing scores with the peak 2012 data (13 year olds scoring 263 and 9 year olds scoring 221) shows a more concerning pattern of declining reading achievement. 
@@ -84,4 +89,4 @@ These findings can help show whether the amount of government spending is suffic
 For the World Bank/UNESCO literacy rate and government expenditure data sources, both data sets held a good amount of percentage data. For the literacy rates, the source organized it by country with data from various countries around the world over the years 2015-2024. For the government expenditure on education source, the data was from years 1980-2024 but the biggest portion of the data was within the last 26 years. By looking at both sources side by side, we found no specific correlation between decreasing literacy rates and government expenditure. In countries that had a substantial amount of government expenditure on education, the literacy rates were still low and vice versa for counties that spent little on education.
 
 # AI Disclosure
-AI (ChatGPT) was used for categorizing data. All writing, analysis, and data visualizations were done by Emma, Navin, and Jai.
+AI (ChatGPT) was used for combining and categorizing data. All writing, analysis, and data visualizations were done by Emma, Navin, and Jai.
