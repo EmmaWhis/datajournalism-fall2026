@@ -32,3 +32,17 @@ These findings can help show whether the amount of government spending is suffic
 
 ### Nut Graf
 While the global literacy rates have increased from 81.12% in 2000 to 87.74% in 2024, reading achievement for American children has declined from its peak in 2012. An analysis of more that five decades of National Assessment of Educational Progress data shows that the average reading among American children dropped seven points between 2012 and 2025. This leaves students just one point higher than they were in 1971. Meanwhile, the World Bank and UNESCO data shows major differences in global literacy growth, with countries like Bangladesh increasing the adult literacy rate by more than 31% over two decades. At the same time, countries like Mali continue to report literacy rates below 36%. Although these datasets measure different aspects of literacy, their findings raise important questions about how educational investment and instructional practices influence literacy rates and what the United States might learn from countries that have continued to progress.
+
+### Plans for Additional Reporting
+If given more time to report this story, we would look into the other factors contributing to the declining literacy rates in the United States and the improving rates of other countries. We would go on to conduct interviews with education experts, literacy specialists, active US school teachers, and people who specialize in education funding. 
+
+In the United States, we would look into why scores began to decline after 2012 and if there were any corresponding changes to education policy or funding. We would also look into why scores among 9 year olds have been able to recover more quickly than those of the 13 year olds. 
+
+Internationally, we would select countries to use as potential case studies. We would investigate the differences in educational investment and access to see if that could help explain the different rates of progress.
+
+## Data Sources
+
+
+
+# AI Disclosure
+AI (ChatGPT) was used for categorizing data. All writing, analysis, and data visualizations were done by Emma, Navin, and Jai.
