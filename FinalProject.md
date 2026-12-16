@@ -18,7 +18,11 @@ This story will work to investigate the relationship between government educatio
 This story will also look into and give a perspective on the declining literacy achievement in the United States.
 
 ### Data Visualization 
-https://datawrapper.dwcdn.net/G1C88/2/ 
+Literacy Rate vs Education Spending Scatter Plot - Jai
+* https://datawrapper.dwcdn.net/G1C88/2/
+
+Literacy Rates vs Education Spending in the US - Navin
+* 
 
 ### Nut Graf
 While the global literacy rates have increased from 81.12% in 2000 to 87.74% in 2024, reading achievement for American children has declined from its peak in 2012. An analysis of more that five decades of National Assessment of Educational Progress data shows that the average reading among American children dropped seven points between 2012 and 2025. This leaves students just one point higher than they were in 1971. Meanwhile, the World Bank and UNESCO data shows major differences in global literacy growth, with countries like Bangladesh increasing the adult literacy rate by more than 31% over two decades. At the same time, countries like Mali continue to report literacy rates below 36%. Although these datasets measure different aspects of literacy, their findings raise important questions about how educational investment and instructional practices influence literacy rates and what the United States might learn from countries that have continued to progress.
