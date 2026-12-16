@@ -15,6 +15,8 @@ Literacy is a fundamental skill that has devastating impacts on a person’s edu
 
 This story will work to investigate the relationship between government education spending and literacy rates across the world. Using data from the World Bank, UNESCO Institute for Statistics, and the National Assessment of Educational Progress (NAEP), the story will look at literacy trends, identify countries that have different literacy rates despite similar levels of investment, and explore factors outside of funding that could contribute to these disparities. 
 
+This story will also look into and give a perspective on the declining literacy achievement in the United States.
+
 ### Data Visualization 
 https://datawrapper.dwcdn.net/G1C88/2/ 
 
