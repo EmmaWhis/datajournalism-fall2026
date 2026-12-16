@@ -23,7 +23,7 @@ Literacy Rate vs Education Spending Scatter Plot - Jai
   
   * Combined dataset used: https://drive.google.com/file/d/1vCpc6pK0OTz4judpu-G06MUkJI24R6Ga/view?usp=drive_link 
 
-Literacy Rates vs Education Spending in the US - Navin
+Recent Global Literacy Rates (% of people age 15+) - Navin
 * https://www.datawrapper.de/_/X5x0K/
   
   * Dataset used: https://american0-my.sharepoint.com/:x:/g/personal/ng3757a_american_edu/IQCOKp4inUe9T6ZeL4CcmSoHAWQDxIyz1b06arKrADTB2R0?e=Th82WZ 
